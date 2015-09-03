@@ -1,0 +1,3 @@
+Given what we have discussed about the steps of problem solving- what do you predict are the expectations regarding problem solving and writing programs in this class? Why?
+
+Hmmm.... Well I guess what we'd be expected to do is to check, re-check, and triple check the code for problems, and solve them (There are 99 computer viruses on the wall, take one down, patch it around, 158 computer viruses on the wall) and make sure it's the best thing we can come up with
